@@ -41,7 +41,7 @@ void auger() {
   Serial.print(lastused);
   if (reset == 10){
     digitalWrite(dirPin, LOW);  
-    for (int i = 0; i < 50; i++) {
+    for (int i = 0; i < 50; i++) { // i < X. Increase X to make more food dispence 
       digitalWrite(stepPin, HIGH);
       delayMicroseconds(microDelay);
       digitalWrite(stepPin, LOW);
@@ -93,5 +93,5 @@ void looop() {
 
 void loop() {
   auger();
-  delay(10000);
+  delay(10000); //How often food despences
 }
